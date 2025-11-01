@@ -1,0 +1,97 @@
+body {
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+  min-height: 80vh;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+}
+
+#inputBuscar {
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* ---- Tarjetas ---- */
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  background-color: #fff;
+  padding: 1rem;
+  overflow-y: auto;
+  max-height: 180px;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.card-footer {
+  background-color: #f1f1f1;
+  font-size: 0.8rem;
+}
+
+/* ---- Layout ---- */
+#contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+#contenedor .col-sm-12,
+#contenedor .col-md-6,
+#contenedor .col-lg-4 {
+  flex: 0 1 30%;
+  max-width: 30%;
+}
+
+@media (max-width: 768px) {
+  #contenedor .col-sm-12,
+  #contenedor .col-md-6,
+  #contenedor .col-lg-4 {
+    flex: 0 1 45%;
+    max-width: 45%;
+  }
+}
+
+@media (max-width: 576px) {
+  #contenedor .col-sm-12,
+  #contenedor .col-md-6,
+  #contenedor .col-lg-4 {
+    flex: 0 1 90%;
+    max-width: 90%;
+  }
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+  margin-top: 3rem;
+}
